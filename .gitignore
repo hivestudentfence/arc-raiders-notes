@@ -1,0 +1,7 @@
+# k8q6-616759
+*.out
+bin/
+vendor/
+*.lock.bak
+target/
+# 4hfw-4ea3
