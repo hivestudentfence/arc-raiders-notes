@@ -1,0 +1,16 @@
+{
+  "build": "k8q6-616759",
+  "stack": [
+    "rust",
+    "bash",
+    "go",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 902,
+  "rev": "uy9r-70db"
+}
